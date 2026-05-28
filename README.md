@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # 👋 Hallo, ich bin Alexander
 
 ## Über mich
@@ -9,9 +9,6 @@ Nach über 15 Jahren in der Industrie (CNC, Maschinenbau, Logistik, Service) hab
 ## 🎨 Meine kreative Arbeit – Seluna/Simlu Comic-Universum
 Ich entwickle ein konsistentes visuelles Universum mit KI-Bildgenerierung. Hier ein kleiner Einblick:
 
-[Bild 1 einfügen – z.B. Seluna im Traum]
-[Bild 2 einfügen – z.B. Aliben mit leuchtenden Runen]
-[Bild 3 einfügen – z.B. ein Charakter aus deiner Sammlung]
 
 *Über 30 konsistente Charaktere, entwickle die visuelle Ästhetik eines eigenen Comic-Universums.*
 
